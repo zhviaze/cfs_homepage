@@ -1,0 +1,86 @@
+[
+  {
+    "title": "会社紹介",
+    "slug": "company-introduction",
+    "items": 19,
+    "images": 0
+  },
+  {
+    "title": "会社概要",
+    "slug": "company-profile",
+    "items": 31,
+    "images": 0
+  },
+  {
+    "title": "業務領域",
+    "slug": "services",
+    "items": 11,
+    "images": 5
+  },
+  {
+    "title": "GameSolution",
+    "slug": "game-solution",
+    "items": 1,
+    "images": 1
+  },
+  {
+    "title": "USDC Term&Condition",
+    "slug": "usdc-terms",
+    "items": 352,
+    "images": 0
+  },
+  {
+    "title": "CFS決済サービス利用規約",
+    "slug": "cfs-payment-service-terms",
+    "items": 282,
+    "images": 0
+  },
+  {
+    "title": "Pay Master 用户协议",
+    "slug": "pay-master-user-agreement",
+    "items": 283,
+    "images": 0
+  },
+  {
+    "title": "Pay Master 缴费服务使用协议",
+    "slug": "pay-master-payment-service-agreement",
+    "items": 114,
+    "images": 0
+  },
+  {
+    "title": "Pay Master隐私政策",
+    "slug": "pay-master-privacy-policy",
+    "items": 247,
+    "images": 0
+  },
+  {
+    "title": "大额支付方法",
+    "slug": "large-payment-method",
+    "items": 0,
+    "images": 1
+  },
+  {
+    "title": "大额支付方法2",
+    "slug": "large-payment-method-2",
+    "items": 1,
+    "images": 1
+  },
+  {
+    "title": "ホーム ｂｋ",
+    "slug": "home-backup",
+    "items": 7,
+    "images": 4
+  },
+  {
+    "title": "home",
+    "slug": "home-legacy",
+    "items": 60,
+    "images": 0
+  },
+  {
+    "title": "「home」のコピー",
+    "slug": "home-copy",
+    "items": 14,
+    "images": 0
+  }
+]

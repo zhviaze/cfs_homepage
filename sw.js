@@ -1,4 +1,4 @@
-const CACHE_NAME = "cfs-homepage-v2";
+const CACHE_NAME = "cfs-homepage-v3";
 const CACHE_ASSETS = [
   "./",
   "./index.html",
@@ -23,6 +23,19 @@ const CACHE_ASSETS = [
   "./information-security-policy.html",
   "./antisocial-policy.html",
   "./aml-cft-policy.html",
+  "./assets/cfs-pages/game-solution/game-solution-2.png",
+  "./assets/cfs-pages/home-backup/home-backup-2.jpg",
+  "./assets/cfs-pages/home-backup/home-backup-3.jpg",
+  "./assets/cfs-pages/home-backup/home-backup-4.jpg",
+  "./assets/cfs-pages/home-backup/home-backup-5.jpg",
+  "./assets/cfs-pages/large-payment-method-2/large-payment-method-2-2.png",
+  "./assets/cfs-pages/large-payment-method/large-payment-method-2.png",
+  "./assets/cfs-pages/manifest.json",
+  "./assets/cfs-pages/services/services-2.jpg",
+  "./assets/cfs-pages/services/services-3.jpg",
+  "./assets/cfs-pages/services/services-4.jpg",
+  "./assets/cfs-pages/services/services-5.jpg",
+  "./assets/cfs-pages/services/services-6.jpg",
   "./assets/cfs-logo-mark.png",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png"
