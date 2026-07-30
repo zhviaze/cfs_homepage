@@ -1,4 +1,4 @@
-const CACHE_NAME = "cfs-homepage-v3";
+const CACHE_NAME = "cfs-homepage-v4";
 const CACHE_ASSETS = [
   "./",
   "./index.html",
