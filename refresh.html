@@ -80,7 +80,9 @@
           await Promise.all(keys.map((key) => caches.delete(key)));
         }
 
-        location.replace(`${target}${target.includes("?") ? "&" : "?"}cache=${Date.now()}`);
+        await fetch(target, { cache: "reload", credentials: "same-origin" }).catch(() => {});
+
+        location.replace(target);
       })();
     </script>
   </body>
