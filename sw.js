@@ -1,8 +1,10 @@
-const CACHE_NAME = "cfs-homepage-v7";
+const CACHE_NAME = "cfs-homepage-v8";
 const CACHE_ASSETS = [
   "./",
   "./index.html",
   "./contact.html",
+  "./cfs-term-of-use/",
+  "./cfs-term-of-use/index.html",
   "./cfs-pages/",
   "./cfs-pages/index.html",
   "./cfs-pages/company-introduction.html",
