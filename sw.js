@@ -1,4 +1,4 @@
-const CACHE_NAME = "cfs-homepage-v10";
+const CACHE_NAME = "cfs-homepage-v11";
 const CACHE_ASSETS = [
   "./",
   "./index.html",
@@ -25,6 +25,7 @@ const CACHE_ASSETS = [
   "./information-security-policy.html",
   "./antisocial-policy.html",
   "./aml-cft-policy.html",
+  "./merchant-inf-exchange.html",
   "./assets/cfs-pages/game-solution/game-solution-2.png",
   "./assets/cfs-pages/home-backup/home-backup-2.jpg",
   "./assets/cfs-pages/home-backup/home-backup-3.jpg",
